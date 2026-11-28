@@ -1,0 +1,530 @@
+{
+  "donations": [
+    {
+      "id": "seed-donation-001",
+      "item": "Rice",
+      "category": "Food",
+      "unit": "kg",
+      "quantity": 12,
+      "donor": "Community Center",
+      "date": "2026-11-26",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-002",
+      "item": "Canned vegetables",
+      "category": "Food",
+      "unit": "cans",
+      "quantity": 18,
+      "donor": "Northside Market",
+      "date": "2026-11-23",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-003",
+      "item": "Blankets",
+      "category": "Shelter",
+      "unit": "pieces",
+      "quantity": 24,
+      "donor": "Riverbend Foundation",
+      "date": "2026-11-20",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-004",
+      "item": "Winter coats",
+      "category": "Clothing",
+      "unit": "pieces",
+      "quantity": 30,
+      "donor": "Local Volunteers",
+      "date": "2026-11-17",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-005",
+      "item": "First-aid kits",
+      "category": "Medical",
+      "unit": "kits",
+      "quantity": 8,
+      "donor": "Anonymous donor",
+      "date": "2026-11-14",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-006",
+      "item": "Soap bars",
+      "category": "Hygiene",
+      "unit": "bars",
+      "quantity": 12,
+      "donor": "Community Center",
+      "date": "2026-11-11",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-007",
+      "item": "Bottled water",
+      "category": "Water",
+      "unit": "bottles",
+      "quantity": 18,
+      "donor": "Northside Market",
+      "date": "2026-11-08",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-008",
+      "item": "School notebooks",
+      "category": "Education",
+      "unit": "pieces",
+      "quantity": 24,
+      "donor": "Riverbend Foundation",
+      "date": "2026-11-05",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-009",
+      "item": "Baby formula",
+      "category": "Food",
+      "unit": "tins",
+      "quantity": 30,
+      "donor": "Local Volunteers",
+      "date": "2026-11-02",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-010",
+      "item": "Sleeping bags",
+      "category": "Shelter",
+      "unit": "pieces",
+      "quantity": 8,
+      "donor": "Anonymous donor",
+      "date": "2026-10-30",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-011",
+      "item": "Rice",
+      "category": "Food",
+      "unit": "kg",
+      "quantity": 12,
+      "donor": "Community Center",
+      "date": "2026-10-27",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-012",
+      "item": "Canned vegetables",
+      "category": "Food",
+      "unit": "cans",
+      "quantity": 18,
+      "donor": "Northside Market",
+      "date": "2026-10-24",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-013",
+      "item": "Blankets",
+      "category": "Shelter",
+      "unit": "pieces",
+      "quantity": 24,
+      "donor": "Riverbend Foundation",
+      "date": "2026-10-21",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-014",
+      "item": "Winter coats",
+      "category": "Clothing",
+      "unit": "pieces",
+      "quantity": 30,
+      "donor": "Local Volunteers",
+      "date": "2026-10-18",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-015",
+      "item": "First-aid kits",
+      "category": "Medical",
+      "unit": "kits",
+      "quantity": 8,
+      "donor": "Anonymous donor",
+      "date": "2026-10-15",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-016",
+      "item": "Soap bars",
+      "category": "Hygiene",
+      "unit": "bars",
+      "quantity": 12,
+      "donor": "Community Center",
+      "date": "2026-10-12",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-017",
+      "item": "Bottled water",
+      "category": "Water",
+      "unit": "bottles",
+      "quantity": 18,
+      "donor": "Northside Market",
+      "date": "2026-10-09",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-018",
+      "item": "School notebooks",
+      "category": "Education",
+      "unit": "pieces",
+      "quantity": 24,
+      "donor": "Riverbend Foundation",
+      "date": "2026-10-06",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-019",
+      "item": "Baby formula",
+      "category": "Food",
+      "unit": "tins",
+      "quantity": 30,
+      "donor": "Local Volunteers",
+      "date": "2026-10-03",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-020",
+      "item": "Sleeping bags",
+      "category": "Shelter",
+      "unit": "pieces",
+      "quantity": 8,
+      "donor": "Anonymous donor",
+      "date": "2026-09-30",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-021",
+      "item": "Rice",
+      "category": "Food",
+      "unit": "kg",
+      "quantity": 12,
+      "donor": "Community Center",
+      "date": "2026-09-27",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-022",
+      "item": "Canned vegetables",
+      "category": "Food",
+      "unit": "cans",
+      "quantity": 18,
+      "donor": "Northside Market",
+      "date": "2026-09-24",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-023",
+      "item": "Blankets",
+      "category": "Shelter",
+      "unit": "pieces",
+      "quantity": 24,
+      "donor": "Riverbend Foundation",
+      "date": "2026-09-21",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-024",
+      "item": "Winter coats",
+      "category": "Clothing",
+      "unit": "pieces",
+      "quantity": 30,
+      "donor": "Local Volunteers",
+      "date": "2026-09-18",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-025",
+      "item": "First-aid kits",
+      "category": "Medical",
+      "unit": "kits",
+      "quantity": 8,
+      "donor": "Anonymous donor",
+      "date": "2026-09-15",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-026",
+      "item": "Soap bars",
+      "category": "Hygiene",
+      "unit": "bars",
+      "quantity": 12,
+      "donor": "Community Center",
+      "date": "2026-09-12",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-027",
+      "item": "Bottled water",
+      "category": "Water",
+      "unit": "bottles",
+      "quantity": 18,
+      "donor": "Northside Market",
+      "date": "2026-09-09",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-028",
+      "item": "School notebooks",
+      "category": "Education",
+      "unit": "pieces",
+      "quantity": 24,
+      "donor": "Riverbend Foundation",
+      "date": "2026-09-06",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-029",
+      "item": "Baby formula",
+      "category": "Food",
+      "unit": "tins",
+      "quantity": 30,
+      "donor": "Local Volunteers",
+      "date": "2026-09-03",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-030",
+      "item": "Sleeping bags",
+      "category": "Shelter",
+      "unit": "pieces",
+      "quantity": 8,
+      "donor": "Anonymous donor",
+      "date": "2026-08-31",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-031",
+      "item": "Rice",
+      "category": "Food",
+      "unit": "kg",
+      "quantity": 12,
+      "donor": "Community Center",
+      "date": "2026-11-26",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-032",
+      "item": "Canned vegetables",
+      "category": "Food",
+      "unit": "cans",
+      "quantity": 18,
+      "donor": "Northside Market",
+      "date": "2026-11-23",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-033",
+      "item": "Blankets",
+      "category": "Shelter",
+      "unit": "pieces",
+      "quantity": 24,
+      "donor": "Riverbend Foundation",
+      "date": "2026-11-20",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-034",
+      "item": "Winter coats",
+      "category": "Clothing",
+      "unit": "pieces",
+      "quantity": 30,
+      "donor": "Local Volunteers",
+      "date": "2026-11-17",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-035",
+      "item": "First-aid kits",
+      "category": "Medical",
+      "unit": "kits",
+      "quantity": 8,
+      "donor": "Anonymous donor",
+      "date": "2026-11-14",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-036",
+      "item": "Soap bars",
+      "category": "Hygiene",
+      "unit": "bars",
+      "quantity": 12,
+      "donor": "Community Center",
+      "date": "2026-11-11",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-037",
+      "item": "Bottled water",
+      "category": "Water",
+      "unit": "bottles",
+      "quantity": 18,
+      "donor": "Northside Market",
+      "date": "2026-11-08",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-038",
+      "item": "School notebooks",
+      "category": "Education",
+      "unit": "pieces",
+      "quantity": 24,
+      "donor": "Riverbend Foundation",
+      "date": "2026-11-05",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-039",
+      "item": "Baby formula",
+      "category": "Food",
+      "unit": "tins",
+      "quantity": 30,
+      "donor": "Local Volunteers",
+      "date": "2026-11-02",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-donation-040",
+      "item": "Sleeping bags",
+      "category": "Shelter",
+      "unit": "pieces",
+      "quantity": 8,
+      "donor": "Anonymous donor",
+      "date": "2026-10-30",
+      "notes": "Sample donation",
+      "created_at": "2026-11-26T11:03:19"
+    }
+  ],
+  "distributions": [
+    {
+      "id": "seed-distribution-001",
+      "item": "Rice",
+      "quantity": 4,
+      "recipient": "Maple Street Shelter",
+      "date": "2026-11-25",
+      "notes": "Sample distribution",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-distribution-002",
+      "item": "Canned vegetables",
+      "quantity": 6,
+      "recipient": "Hope Family Services",
+      "date": "2026-11-21",
+      "notes": "Sample distribution",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-distribution-003",
+      "item": "Blankets",
+      "quantity": 8,
+      "recipient": "Eastside Community Pantry",
+      "date": "2026-11-17",
+      "notes": "Sample distribution",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-distribution-004",
+      "item": "Winter coats",
+      "quantity": 4,
+      "recipient": "Harbor Outreach",
+      "date": "2026-11-13",
+      "notes": "Sample distribution",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-distribution-005",
+      "item": "First-aid kits",
+      "quantity": 6,
+      "recipient": "Maple Street Shelter",
+      "date": "2026-11-09",
+      "notes": "Sample distribution",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-distribution-006",
+      "item": "Soap bars",
+      "quantity": 8,
+      "recipient": "Hope Family Services",
+      "date": "2026-11-05",
+      "notes": "Sample distribution",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-distribution-007",
+      "item": "Bottled water",
+      "quantity": 4,
+      "recipient": "Eastside Community Pantry",
+      "date": "2026-11-01",
+      "notes": "Sample distribution",
+      "created_at": "2026-11-26T11:03:19"
+    },
+    {
+      "id": "seed-distribution-008",
+      "item": "Baby formula",
+      "quantity": 6,
+      "recipient": "Harbor Outreach",
+      "date": "2026-10-28",
+      "notes": "Sample distribution",
+      "created_at": "2026-11-26T11:03:19"
+    }
+  ],
+  "adjustments": [
+    {
+      "id": "f5f9f4da-7549-431a-a64d-28201c894450",
+      "item": "Blankets",
+      "category": "Shelter",
+      "unit": "pieces",
+      "quantity": 4,
+      "reason": "44",
+      "date": "2026-11-26",
+      "created_at": "2026-11-26T11:15:57"
+    }
+  ]
+}

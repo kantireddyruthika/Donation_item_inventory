@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}Overview{% endblock %}
+{% block content %}
+<section class="page-heading d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+  <div><p class="eyebrow">YOUR IMPACT, AT A GLANCE</p><h1>Good things are <span class="text-accent">happening.</span></h1><p class="text-muted mb-0">A clear view of the generosity moving through your community.</p></div>
+  <a class="btn btn-primary" href="{{ url_for('donations') }}"><i class="bi bi-plus-lg me-2"></i>Record a donation</a>
+</section>
+{% if low_stock_items %}
+<div class="alert low-stock-banner d-flex align-items-start gap-3 mb-4"><i class="bi bi-exclamation-circle-fill mt-1"></i><div><strong>Some shelves need attention</strong><div class="small mt-1">{% for item in low_stock_items %}{{ item.item }} ({{ item.available }} {{ item.unit }}){% if not loop.last %} · {% endif %}{% endfor %}</div></div><a class="alert-link ms-auto text-nowrap" href="{{ url_for('inventory', low_stock=1) }}">Review stock <i class="bi bi-arrow-right"></i></a></div>
+{% endif %}
+<section class="row g-3 g-xl-4 mb-4">
+  <div class="col-6 col-xl-3"><article class="stat-card"><div class="stat-icon mint"><i class="bi bi-box2-heart"></i></div><p class="stat-label">Items donated</p><div class="stat-value">{{ total_donated|int }}</div><p class="stat-note">Across {{ inventory|length }} item types</p></article></div>
+  <div class="col-6 col-xl-3"><article class="stat-card"><div class="stat-icon lilac"><i class="bi bi-send-heart"></i></div><p class="stat-label">Items distributed</p><div class="stat-value">{{ total_distributed|int }}</div><p class="stat-note">Delivered to local partners</p></article></div>
+  <div class="col-6 col-xl-3"><article class="stat-card"><div class="stat-icon peach"><i class="bi bi-boxes"></i></div><p class="stat-label">Available now</p><div class="stat-value">{{ total_available|int }}</div><p class="stat-note">Ready to make an impact</p></article></div>
+  <div class="col-6 col-xl-3"><article class="stat-card"><div class="stat-icon rose"><i class="bi bi-bell"></i></div><p class="stat-label">Low-stock items</p><div class="stat-value">{{ low_stock_items|length }}</div><p class="stat-note">At or below {{ low_stock_threshold }} units</p></article></div>
+</section>
+<section class="row g-3 g-xl-4 mb-4">
+  <div class="col-xl-7"><article class="content-card h-100"><div class="section-title"><div><p class="eyebrow mb-1">INVENTORY MIX</p><h2>Available by category</h2></div><a href="{{ url_for('inventory') }}" class="text-link">View inventory <i class="bi bi-arrow-up-right"></i></a></div><div class="chart-wrap"><canvas id="categoryChart" aria-label="Available inventory by category"></canvas></div></article></div>
+  <div class="col-xl-5"><article class="content-card h-100"><div class="section-title"><div><p class="eyebrow mb-1">STOCK CHECK</p><h2>Items to keep an eye on</h2></div><span class="badge rounded-pill badge-soft">{{ low_stock_items|length }} alerts</span></div>
+    {% if low_stock_items %}<div class="stock-alert-list">{% for item in low_stock_items[:5] %}<div class="stock-row"><span class="item-avatar">{{ item.item[:1]|upper }}</span><div class="flex-grow-1"><strong>{{ item.item }}</strong><small class="d-block text-muted">{{ item.category }}</small></div><span class="stock-qty">{{ item.available }} <small>{{ item.unit }}</small></span></div>{% endfor %}</div>{% else %}<div class="empty-state py-4"><i class="bi bi-check2-circle"></i><p>All stocked up. No low-stock alerts.</p></div>{% endif %}
+  </article></div>
+</section>
+<section class="content-card"><div class="section-title"><div><p class="eyebrow mb-1">LATEST ACTIVITY</p><h2>Recent movement</h2></div><a href="{{ url_for('distributions') }}" class="text-link">All distributions <i class="bi bi-arrow-up-right"></i></a></div>
+  {% if recent_activity %}<div class="table-responsive"><table class="table align-middle data-table mb-0"><thead><tr><th>Activity</th><th>Item</th><th>People</th><th>Date</th><th class="text-end">Quantity</th></tr></thead><tbody>
+  {% for row in recent_activity %}<tr><td><span class="activity-pill {{ 'activity-in' if row.activity_type == 'Donation' else 'activity-out' }}"><i class="bi {{ 'bi-arrow-down-left' if row.activity_type == 'Donation' else 'bi-arrow-up-right' }}"></i> {{ row.activity_type }}</span></td><td class="fw-semibold">{{ row.item }}</td><td class="text-muted">{{ row.donor if row.activity_type == 'Donation' else row.recipient }}</td><td class="text-muted">{{ row.date }}</td><td class="text-end fw-semibold">{{ '+' if row.activity_type == 'Donation' else '−' }}{{ row.quantity }}</td></tr>{% endfor %}
+  </tbody></table></div>{% else %}<div class="empty-state"><i class="bi bi-inboxes"></i><p>No activity yet.</p></div>{% endif %}
+</section>
+{% endblock %}
+{% block scripts %}<script>
+  window.kindredChartData = {{ {"labels": category_labels, "values": category_values}|tojson }};
+</script>{% endblock %}

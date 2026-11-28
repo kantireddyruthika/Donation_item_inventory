@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Distributions{% endblock %}
+{% block content %}
+<section class="page-heading d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4"><div><p class="eyebrow">HELP, HEADED OUT</p><h1>Distributions</h1><p class="text-muted mb-0">Track items delivered to the people and partners who need them.</p></div><button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#distributionModal" {% if not inventory %}disabled{% endif %}><i class="bi bi-plus-lg me-2"></i>Record distribution</button></section>
+<section class="content-card">
+  <form method="get" class="toolbar mb-3"><div class="search-wrap"><i class="bi bi-search"></i><input name="q" value="{{ query }}" class="form-control" placeholder="Search recipient or item" aria-label="Search distributions"></div><span class="text-muted small">{{ distributions|length }} records</span></form>
+  {% if distributions %}<div class="table-responsive"><table class="table align-middle data-table mb-0"><thead><tr><th>Item</th><th>Recipient</th><th>Date</th><th>Notes</th><th class="text-end">Quantity</th></tr></thead><tbody>{% for row in distributions %}<tr><td class="fw-semibold">{{ row.item }}</td><td>{{ row.recipient }}</td><td class="text-muted">{{ row.date }}</td><td class="text-muted">{{ row.notes or '—' }}</td><td class="text-end fw-semibold text-primary">−{{ row.quantity }}</td></tr>{% endfor %}</tbody></table></div>{% else %}<div class="empty-state"><i class="bi bi-send"></i><p>No distributions match your search.</p></div>{% endif %}
+</section>
+<div class="modal fade" id="distributionModal" tabindex="-1" aria-labelledby="distributionModalLabel" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content modal-card"><form method="post" class="needs-validation" novalidate>
+  <div class="modal-header border-0 pb-0"><div><p class="eyebrow mb-1">OUTGOING SUPPORT</p><h2 class="modal-title fs-4" id="distributionModalLabel">Record a distribution</h2></div><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+  <div class="modal-body"><div class="row g-3">
+    <div class="col-8"><label class="form-label" for="distributionItem">Item</label><select id="distributionItem" class="form-select" name="item" required><option value="">Choose an item</option>{% for row in inventory %}<option value="{{ row.item }}">{{ row.item }} · {{ row.available }} {{ row.unit }} available</option>{% endfor %}</select><div class="invalid-feedback">Select an item.</div></div>
+    <div class="col-4"><label class="form-label" for="distributionQuantity">Quantity</label><input id="distributionQuantity" type="number" class="form-control" name="quantity" min="1" max="100000" required><div class="invalid-feedback">Enter a positive quantity.</div></div>
+    <div class="col-8"><label class="form-label" for="distributionRecipient">Recipient</label><input id="distributionRecipient" class="form-control" name="recipient" maxlength="100" required placeholder="Organization or household"><div class="invalid-feedback">Enter a recipient.</div></div>
+    <div class="col-4"><label class="form-label" for="distributionDate">Date</label><input id="distributionDate" type="date" class="form-control" name="date" value="{{ today }}" max="{{ today }}" required></div>
+    <div class="col-12"><label class="form-label" for="distributionNotes">Notes <span class="text-muted fw-normal">(optional)</span></label><textarea id="distributionNotes" class="form-control" name="notes" rows="2" maxlength="500"></textarea></div>
+  </div></div><div class="modal-footer border-0 pt-0"><button type="button" class="btn btn-light" data-bs-dismiss="modal">Cancel</button><button type="submit" class="btn btn-primary">Save distribution</button></div>
+</form></div></div></div>
+{% endblock %}

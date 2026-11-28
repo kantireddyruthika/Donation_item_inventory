@@ -1,0 +1,3 @@
+{% extends "base.html" %}
+{% block title %}Something went wrong{% endblock %}
+{% block content %}<div class="empty-state error-state"><i class="bi bi-cloud-exclamation"></i><h1>We couldn't load this page.</h1><p class="text-muted">Please try again. If the problem continues, check the application log and inventory data file.</p><a class="btn btn-primary" href="{{ url_for('dashboard') }}">Back to overview</a></div>{% endblock %}
